@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "489564189788",
+    "project_id": "cmput301-lab-05-1ce2b",
+    "storage_bucket": "cmput301-lab-05-1ce2b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:489564189788:android:6303afde8b072358726299",
+        "android_client_info": {
+          "package_name": "com.example.lab5_starter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZvP9uNe5-EhTjLUT4p9HrO6K4kLHjJmI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

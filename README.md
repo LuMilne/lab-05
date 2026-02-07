@@ -2,12 +2,14 @@
 
 ## Student Details
 
-- **Full Name:** `<Enter name>`
-- **CCID:** `<Enter ccid>`
+- **Full Name:** `Lucas Milne``
+- **CCID:** `lemilne`
 
 ## References and Resources
 
-List any resources used here, or simply put `N/A` if not applicable.
+https://ualberta-cmput301.github.io/labs/slides/Lab5FIntegNew.pdf
+
+https://stackoverflow.com/questions/12500122/how-to-add-a-delete-button-to-my-dialog
 
 ## Verbal Collaboration
 
